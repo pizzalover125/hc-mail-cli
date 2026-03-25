@@ -1,0 +1,23 @@
+[package]
+name = "hc-mail"
+version = "0.1.1"
+edition = "2024"
+description = "A terminal viewer for Hack Club Mail"
+readme = "README.md"
+license = "MIT"
+
+[[bin]]
+name = "hc-mail"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+crossterm = "0.29"
+dirs = "5"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+rpassword = "7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+toml = "0.8"
+unicode-segmentation = "=1.12.0"
